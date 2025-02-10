@@ -1,0 +1,1 @@
+Welcome! We're so happy to have you here, and we're excited to explain how our program works. Here we'll go through the formula and the criteria for evaluating books.
